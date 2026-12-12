@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Subagent model and reasoning effort",
+    "description": "Open a subagent from Tasks to see its latest request model and reasoning effort above the composer. Shows the initial configuration before the first request and flags missing values. Read-only."
+  }
+}

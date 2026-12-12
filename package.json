@@ -1,0 +1,25 @@
+{
+  "name": "dsh-subagent-model-info",
+  "version": "1.0.0",
+  "description": "See the model and reasoning effort recorded for each DeepSeek Harness subagent, right above the message box.",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": { "test": "node --check client.js && node --test index.test.js" },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": ["index.js", "client.js", "cordis.patch.yml", "locale/*.json", "icon.svg"],
+  "dependencies": { "zod": "^4.0.0" },
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-conversation", "@deepseek-ai/dsh-client-ui-chat"]
+    }
+  }
+}
